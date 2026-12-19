@@ -45,3 +45,12 @@ Topshiriqlar faqat shaxsiy/izolyatsiyalangan laboratoriyalar va aniq ruxsat beri
 ## Texnik tekshiruv
 
 `SHA256SUMS.txt` fayldagi PDF nazorat yig‘indisini saqlaydi.
+
+Python 3.11+ bilan repozitoriy ildizida tekshirish:
+
+```bash
+python verify_pdf.py
+python -m unittest discover -s tests
+```
+
+`PDF_SHA256=PASS` faqat fayl baytlari e'lon qilingan nazorat yig‘indisiga mosligini bildiradi; PDF maʼlumotlari, litsenziya va darslik mazmunining tahririy QA holatini o‘zgartirmaydi. Nazorat yig‘indisi imzo emas.
